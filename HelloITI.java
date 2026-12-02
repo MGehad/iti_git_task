@@ -4,6 +4,6 @@ class HelloITI {
     }
 
     public void printHelloGit() {
-        System.out.println("Hello, Git!");
+        System.out.println("Hello, Git");
     }
 }

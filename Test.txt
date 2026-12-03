@@ -1,5 +1,3 @@
-<<<<<<< HEAD
+hello, i am alfawakhry
 Welcome
-=======
 hello, :)
->>>>>>> ee80cb820fe40888e7a50cbdaed7c18a71aee586
